@@ -41,7 +41,7 @@
 |---|---|---|
 | **Windows** (recommended) | [Microsoft Store](https://apps.microsoft.com/detail/9NQFX4G5VV4V) | Automatic, through the Store |
 | **Windows** (installer) | [`JenerScouts-Setup-x.y.z.exe`](https://github.com/PrimeExtremo/JenerScouts/releases/latest) | Automatic, signature-checked |
-| **Ubuntu / Mint / Debian** | `sudo apt install jenerscouts` ([set up once](#linux-apt)) | Automatic, with your system updates |
+| **Ubuntu / Mint / Debian** | `curl -fsSL https://jener.dev/install.sh \| sh` | Automatic, with your system updates |
 | **Linux** (any distro) | [`.AppImage`](https://github.com/PrimeExtremo/JenerScouts/releases/latest) | Automatic, signature-checked |
 
 No account, no sign-up.
@@ -51,13 +51,7 @@ No account, no sign-up.
 
 - **Windows installer:** SmartScreen may show "Windows protected your PC" because the installer uses JenerDev's own certificate. Click **More info → Run anyway**. The Store version doesn't show this.
 - **AppImage:** `chmod +x JenerScouts-*.AppImage`, then double-click it or run it from a terminal.
-- <a id="linux-apt"></a>**Ubuntu, Mint, Debian:** add the JenerDev repo once, then install:
-  ```bash
-  curl -fsSL https://jener.dev/apt/key.gpg | sudo tee /usr/share/keyrings/jenerdev.gpg > /dev/null
-  echo "deb [arch=amd64 signed-by=/usr/share/keyrings/jenerdev.gpg] https://jener.dev/apt stable main" | sudo tee /etc/apt/sources.list.d/jenerdev.list
-  sudo apt update && sudo apt install jenerscouts
-  ```
-  New versions then arrive with your normal system updates. The `.deb` file is also on [Releases](https://github.com/PrimeExtremo/JenerScouts/releases/latest).
+- <a id="linux-apt"></a>**Ubuntu, Mint, Debian:** paste `curl -fsSL https://jener.dev/install.sh | sh` in a terminal. It adds the signed JenerDev repo and installs the app. New versions then arrive with your normal system updates.
 - **Tray:** closing the window keeps JenerScouts in the tray so alerts still arrive. Quit from the tray menu. On GNOME, tray icons need the AppIndicator extension (Ubuntu includes it).
 
 </details>
