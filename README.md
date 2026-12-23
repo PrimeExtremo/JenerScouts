@@ -81,7 +81,7 @@ Stories open in a built-in reader that blocks ads, trackers and pop-ups, and you
 ### Deals, only if you want them
 <img src="docs/deals.jpg" width="100%" alt="Live deals with prices and discounts">
 
-Turn on live deals from Slickdeals, DealNews and Ben's Bargains: price mistakes, freebies, Amazon, food and penny deals, with desktop alerts for the ones you care about. Or leave them off and keep JenerScouts about security.
+The first time you open the app, it asks what you're into. Pick deals to get price mistakes, freebies, Amazon, food and penny deals from Slickdeals, DealNews and Ben's Bargains, with desktop alerts for the ones you care about. Pick none and the Deals tab stays hidden. You can change this anytime in Settings.
 
 ## How the score works
 
@@ -98,7 +98,13 @@ When a story names a **CVE**, the score is its official **CVSS** rating from the
 
 - No account, no analytics, no tracking.
 - Settings, saved links and cached news stay on your device (`%APPDATA%\JenerScouts` on Windows, `~/.config/JenerScouts` on Linux).
-- The app only contacts the public news and deal sites it reads, NVD and CISA for security data, Have I Been Pwned for the password check (only the first 5 characters of a hash are sent), public ad-block lists for the reader, and GitHub or the Microsoft Store for updates.
+- To work, the app contacts:
+  - **jener.dev** for the shared news and deals lists, and the **news sites** themselves for stories and pictures. Some pictures come from the image hosts those sites use.
+  - **Google's icon service** for the small website icons. It receives the domain names of your saved links and of the news sites and stores shown, not full addresses.
+  - **NVD and CISA** for security data, and **Have I Been Pwned** for the password check (only the first 5 characters of a hash are sent).
+  - **GitHub** for the reader's ad-block lists, and **GitHub or the Microsoft Store** for updates.
+  - **Deal sites and stores** for deals and their pictures. The app may load deals during the first setup, and stops if you don't pick any.
+- Pages you open in the reader load from their own sites, like in any browser.
 - Some Amazon deal links include an affiliate tag, which supports the app at no cost to you.
 
 Full details: [Privacy policy](https://jener.dev/jenerscouts/privacy) · [Terms of use](https://jener.dev/jenerscouts/terms)
@@ -106,6 +112,12 @@ Full details: [Privacy policy](https://jener.dev/jenerscouts/privacy) · [Terms 
 ## Built with
 
 Electron 44 and plain JavaScript. The in-app reader runs in its own sandboxed view with no access to the app, the Windows installer only accepts updates signed by JenerDev's certificate, and the packaged app is hardened against tampering.
+
+## About this repo
+
+This is the download page for JenerScouts: the README, pictures and [releases](https://github.com/PrimeExtremo/JenerScouts/releases). The app is free, but it is not open source, so its code isn't here. The "Source code" files GitHub adds to each release only contain this page.
+
+Found a bug or have an idea? Email [hello@jener.dev](mailto:hello@jener.dev).
 
 ## Formerly JenerDev
 
