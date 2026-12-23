@@ -44,7 +44,7 @@
 | **Ubuntu / Mint / Debian** | `curl -fsSL https://jener.dev/install.sh \| sh` | Automatic, with your system updates |
 | **Linux** (any distro) | [`.AppImage`](https://github.com/PrimeExtremo/JenerScouts/releases/latest) | Automatic, signature-checked |
 
-No account, no sign-up.
+Free, closed source. No account, no sign-up.
 
 <details>
 <summary>Install notes</summary>
@@ -52,7 +52,7 @@ No account, no sign-up.
 - **Windows installer:** SmartScreen may show "Windows protected your PC" because the installer uses JenerDev's own certificate. Click **More info → Run anyway**. The Store version doesn't show this.
 - **AppImage:** `chmod +x JenerScouts-*.AppImage`, then double-click it or run it from a terminal.
 - <a id="linux-apt"></a>**Ubuntu, Mint, Debian:** paste `curl -fsSL https://jener.dev/install.sh | sh` in a terminal. It adds the signed JenerDev repo and installs the app. New versions then arrive with your normal system updates.
-- **Tray:** closing the window keeps JenerScouts in the tray so alerts still arrive. Quit from the tray menu. On GNOME, tray icons need the AppIndicator extension (Ubuntu includes it).
+- **Tray:** with an alert turned on, closing the window keeps JenerScouts in the tray so alerts still arrive. Quit from the tray menu. With no alerts, closing it quits the app. On GNOME, tray icons need the AppIndicator extension (Ubuntu includes it).
 
 </details>
 
@@ -115,7 +115,7 @@ Electron 44 and plain JavaScript. The in-app reader runs in its own sandboxed vi
 
 ## About this repo
 
-This is the download page for JenerScouts: the README, pictures and [releases](https://github.com/PrimeExtremo/JenerScouts/releases). The app is free, but it is not open source, so its code isn't here. The "Source code" files GitHub adds to each release only contain this page.
+This is the download page for JenerScouts: the README, pictures and [releases](https://github.com/PrimeExtremo/JenerScouts/releases). The app is free, closed source, so its code isn't here. The "Source code" files GitHub adds to each release only contain this page.
 
 Found a bug or have an idea? Email [hello@jener.dev](mailto:hello@jener.dev).
 
